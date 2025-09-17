@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About</title>
+  <link rel="stylesheet" href="style.css">
+
+
+  <!-- Start WOWSlider.com HEAD section --> <!-- add to the <head> of your page -->
+  <link rel="stylesheet" type="text/css" href="engine0/style.css" />
+  <script type="text/javascript" src="engine0/jquery.js"></script>
+  <!-- End WOWSlider.com HEAD section -->
+  <!-- Start WOWSlider.com HEAD section --> <!-- add to the <head> of your page -->
+  <link rel="stylesheet" type="text/css" href="engine1/style.css" />
+  <!--script type="text/javascript" src="engine1/jquery.js"></script-->
+  <!-- End WOWSlider.com HEAD section -->
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">Samah</div>
+
+    <!--Nav -->
+    <nav>
+      <ul>
+        <li><a href="../about/index.html">About</a></li>
+        <li><a href="#skill">Skills</a></li>
+        <li><a href="#designs">Designs</a></li>
+        <li><a href="../contact/contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <button class="button"> <a href="../login/login.html">Login</a></button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>About Me</h1>
+    <p>I'm Samah Twfiq,a professional web developer who loves creating beautiful and simple website using HTML and CSS.
+      I enjoy seeing my ideas come to life as interactive pages, and i am always eager to improve my skills and explore
+      new tools and technologies</p>
+  </section>
+
+  <!-- Team Section -->
+  <section class="team">
+    <h2 id="skill">My Skills</h2>
+    <div></div>
+  </section>
+  <!-- Services Section -->
+  <section class="services">
+    <h2 id="designs">My Designs</h2>
+    <div class="cont">
+    <div class="cards"> 
+      <div class="image card1"></div>
+     </div>
+      <div class="cards">
+      <div class="image card2"></div>
+      </div>
+      <div class="cards">
+      <div class="image card3"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© All copy right by Samah.</p>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    function toggleMenu() {
+      document.getElementById("sidebar").classList.toggle("active");
+    }
+  </script>
+
+</body>
+
+</html>

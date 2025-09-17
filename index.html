@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="login/style.css">
+</head>
+
+<body>
+    <!-- <header> -->
+    <!-- <nav> -->
+    <!-- <ul> -->
+    <!-- <li> <a href="../about/about.html">About</a></li> -->
+    <!-- <li><a href="../contact/contact.html">Contact</a></li> -->
+    <!-- <li><a href="../about/about.html#skill">Skills</a></li> -->
+    <!-- <li><a href="../about/about.html#designs">Designs</a></li> -->
+    <!-- </ul> -->
+    <!-- </nav> -->
+    <!-- <div class="burger" id="burger"> -->
+    <!-- <span></span> -->
+    <!-- <span></span> -->
+    <!-- <span></span> -->
+    <!-- </div> -->
+
+    <!-- </header> -->
+    <div class="for">
+        <form action="about/about.html" id="vali">
+            <p>Enter Your Information For Registering</p>
+            <input type="text" name="name" placeholder="Name" id="name">
+            <input type="text" name="num" placeholder="Phone number" id="number">
+            <input type="email" name="em" placeholder="Email" required id="email">
+            <button type="submit">submit</button>
+
+        </form>
+    </div>
+    <script>
+        document.getElementById("vali").addEventListener("submit", function (e) {
+            const name = document.getElementById("name").value.trim();
+            const number = document.getElementById("number").value.trim();
+            const email = document.getElementById("email").value.trim();
+
+            let errors = [];
+
+            // Name check: not empty and no numbers
+            const nameHasNumbers = /\d/;
+            if (name === "") {
+                errors.push("Name cannot be empty.");
+            } else if (nameHasNumbers.test(name)) {
+                errors.push("Name cannot contain numbers.");
+            }
+
+            // Phone number check: not empty, only digits
+            const phoneOnlyDigits = /^[0-9]+$/;
+            if (number === "") {
+                errors.push("Phone number cannot be empty.");
+            } else if (!phoneOnlyDigits.test(number)) {
+                errors.push("Phone number must contain digits only.");
+            }
+
+            // Email check: required (browser also checks format)
+            if (email === "") {
+                errors.push("Email is required.");
+            }
+
+            // If there are errors, prevent form submission and show alerts
+            if (errors.length > 0) {
+                e.preventDefault();
+                alert(errors.join("\n"));
+            }
+        });
+    </script>
+    <script>
+        const navLinks = document.querySelectorAll('nav a');
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', function (e) {
+                const name = document.getElementById("name").value.trim();
+                const number = document.getElementById("number").value.trim();
+                const email = document.getElementById("email").value.trim();
+
+                let errors = [];
+
+                const nameHasNumbers = /\d/;
+                if (name === "") {
+                    errors.push("Name cannot be empty.");
+                } else if (nameHasNumbers.test(name)) {
+                    errors.push("Name cannot contain numbers.");
+                }
+
+                const phoneOnlyDigits = /^[0-9]+$/;
+                if (number === "") {
+                    errors.push("Phone number cannot be empty.");
+                } else if (!phoneOnlyDigits.test(number)) {
+                    errors.push("Phone number must contain digits only.");
+                }
+
+                if (email === "") {
+                    errors.push("Email is required.");
+                }
+
+                if (errors.length > 0) {
+                    e.preventDefault(); // يمنع التنقل
+                    alert("Please complete the form before navigating.\n\n" + errors.join("\n"));
+                }
+            });
+        });
+    </script>
+
+    <script>
+        const burger = document.getElementById('burger');
+        const navMenu = document.querySelector('nav ul');
+
+        burger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+
+</body>
+
+</html>
